@@ -1,4 +1,3 @@
-
 ### [Getting Started](https://github.com/umakantp/jsmart/wiki/Getting-Started)
 ### [Syntax](https://github.com/umakantp/jsmart/wiki/Syntax)
 ### [Variable modifiers](https://github.com/umakantp/jsmart/wiki/Modifiers)
