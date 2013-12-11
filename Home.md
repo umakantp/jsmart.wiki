@@ -26,7 +26,7 @@
 * upper
 * [wordwrap](https://github.com/umakantp/jsmart/wiki/wordwrap)
 
-### [Variable modifiers](https://github.com/umakantp/jsmart/wiki/Statements-and-functions)
+### [Built-in Statements and Functions](https://github.com/umakantp/jsmart/wiki/Statements-and-functions)
 * [{append}](https://github.com/umakantp/jsmart/wiki/append)
 * [{assign}](https://github.com/umakantp/jsmart/wiki/assign)
 * [{block}](https://github.com/umakantp/jsmart/wiki/block)
