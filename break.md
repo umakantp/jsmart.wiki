@@ -9,5 +9,5 @@
     <span style="color:{$color_code}">{$color_name}</span>
     {/foreach}
 
-see also {break} in PHP Smarty documentation](http://www.smarty.net/docs/en/language.function.foreach.tpl#foreach.construct.break)
+see also {break} in [PHP Smarty documentation](http://www.smarty.net/docs/en/language.function.foreach.tpl#foreach.construct.break)
 
