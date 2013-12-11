@@ -67,3 +67,28 @@
 * {mailto}
 * {math}
 * {textformat} 
+
+### API
+* [jSmart constructor](https://github.com/umakantp/jsmart/wiki/constructor)
+* [fetch](https://github.com/umakantp/jsmart/wiki/fetch-API) - returns the template output
+* [prototype.registerPlugin](https://github.com/umakantp/jsmart/wiki/registerPlugin) - dynamically register plugins
+* [prototype.escape_html](https://github.com/umakantp/jsmart/wiki/escape_html)
+* [addDefaultModifier](https://github.com/umakantp/jsmart/wiki/addDefaultModifier)
+* [prototype.registerFilter](https://github.com/umakantp/jsmart/wiki/registerFilter)
+* configLoad
+* clearConfig
+* [prototype.getConfig](https://github.com/umakantp/jsmart/wiki/getConfig) - returns config text
+* [prototype.getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate) - returns template text
+* [prototype.getFile](https://github.com/umakantp/jsmart/wiki/getFile) - return file's text
+* [prototype.getJavascript](https://github.com/umakantp/jsmart/wiki/getJavascript) - return JavaScript code
+* [prototype.auto_literal](https://github.com/umakantp/jsmart/wiki/auto_literal)
+* jSmart.prototype.debugging
+* [prototype.left_delimiter, prototype.right_delimiter](https://github.com/umakantp/jsmart/wiki/left_right_delimiter)
+
+### Extending jSmart With Plugins
+* [How to include one template in another](https://github.com/umakantp/jsmart/wiki/Include-Templates)
+* [Template inheritance (extending) and overriding](https://github.com/umakantp/jsmart/wiki/Template-Inheritance)
+* [Caching](https://github.com/umakantp/jsmart/wiki/Caching)
+* [How to use Smarty template in Javascript](https://github.com/umakantp/jsmart/wiki/Smarty-template-in-javascript)
+* [How to load templates from separate external files](https://github.com/umakantp/jsmart/wiki/Load-templates-from-separate-files)
+
