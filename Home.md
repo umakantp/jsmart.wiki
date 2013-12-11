@@ -85,7 +85,7 @@
 * jSmart.prototype.debugging
 * [prototype.left_delimiter, prototype.right_delimiter](https://github.com/umakantp/jsmart/wiki/left_right_delimiter)
 
-### Extending jSmart With Plugins
+### [Extending jSmart With Plugins](https://github.com/umakantp/jsmart/wiki/Create-Plugin)
 * [How to include one template in another](https://github.com/umakantp/jsmart/wiki/Include-Templates)
 * [Template inheritance (extending) and overriding](https://github.com/umakantp/jsmart/wiki/Template-Inheritance)
 * [Caching](https://github.com/umakantp/jsmart/wiki/Caching)
