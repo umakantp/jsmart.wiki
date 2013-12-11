@@ -52,3 +52,18 @@
 * [{nocache}](https://github.com/umakantp/jsmart/wiki/nocache)
 * [{php}](https://github.com/umakantp/jsmart/wiki/php)
 
+### Plugins
+* {counter}
+* {cycle}
+* {eval}
+* [{fetch}](https://github.com/umakantp/jsmart/wiki/fetch)
+* {html_checkboxes}
+* [{html_image}](https://github.com/umakantp/jsmart/wiki/html_image)
+* {html_options}
+* {html_radios}
+* [{html_select_date}](https://github.com/umakantp/jsmart/wiki/html_select_date)
+* [{html_select_time}](https://github.com/umakantp/jsmart/wiki/html_select_time)
+* {html_table}
+* {mailto}
+* {math}
+* {textformat} 
