@@ -8,7 +8,7 @@ The Smarty delimiters (default _{_ and _}_ ) will be ignored so long as there ar
 
         var tpl = new jSmart(' { $foo } ');
 
-    tpl.fetch({foo:'bar'});  //will return ' bar '
+        tpl.fetch({foo:'bar'});  //will return ' bar '
 
     </script>
 
