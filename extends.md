@@ -21,5 +21,5 @@
 </table>
 
 
-see also [Template inheritance](https://github.com/umakantp/jsmart/wiki/Template-Inhertiance) (extending) and overriding and [{block}](https://github.com/umakantp/jsmart/wiki/block)
+see also [Template inheritance(extending) and overriding](https://github.com/umakantp/jsmart/wiki/Template-Inhertiance)  and [{block}](https://github.com/umakantp/jsmart/wiki/block)
 
