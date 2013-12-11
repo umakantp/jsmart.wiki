@@ -1,5 +1,7 @@
 ### [Getting Started](https://github.com/umakantp/jsmart/wiki/Getting-Started)
+
 ### [Syntax](https://github.com/umakantp/jsmart/wiki/Syntax)
+
 ### [Variable modifiers](https://github.com/umakantp/jsmart/wiki/Modifiers)
 * capitalize 
 * cat
@@ -23,4 +25,30 @@
 * truncate
 * upper
 * [wordwrap](https://github.com/umakantp/jsmart/wiki/wordwrap)
+
+### [Variable modifiers](https://github.com/umakantp/jsmart/wiki/Statements-and-functions)
+* [{append}](https://github.com/umakantp/jsmart/wiki/append)
+* [{assign}](https://github.com/umakantp/jsmart/wiki/assign)
+* [{block}](https://github.com/umakantp/jsmart/wiki/block)
+* [{break}](https://github.com/umakantp/jsmart/wiki/break)
+* [{call}](https://github.com/umakantp/jsmart/wiki/call)
+* [{capture}](https://github.com/umakantp/jsmart/wiki/capture)
+* [{config_load}](https://github.com/umakantp/jsmart/wiki/config_load)
+* [{continue}](https://github.com/umakantp/jsmart/wiki/continue)
+* [{debug}](https://github.com/umakantp/jsmart/wiki/debug)
+* {eval}
+* [{extends}](https://github.com/umakantp/jsmart/wiki/extends)
+* [{for} {forelse}](https://github.com/umakantp/jsmart/wiki/for)
+* [{foreach} {foreachelse}](https://github.com/umakantp/jsmart/wiki/foreach)
+* [{function}](https://github.com/umakantp/jsmart/wiki/function)
+* [{javascript}](https://github.com/umakantp/jsmart/wiki/javascript)
+* [{if},{elseif},{else}](https://github.com/umakantp/jsmart/wiki/if)
+* [{include}](https://github.com/umakantp/jsmart/wiki/include)
+* [{include_javascript}](https://github.com/umakantp/jsmart/wiki/include_javascript)
+* [{include_php}](https://github.com/umakantp/jsmart/wiki/include_php)
+* {insert}
+* {ldelim},{rdelim}
+* {literal}
+* [{nocache}](https://github.com/umakantp/jsmart/wiki/nocache)
+* [{php}](https://github.com/umakantp/jsmart/wiki/php)
 
