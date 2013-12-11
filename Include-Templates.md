@@ -1,4 +1,4 @@
-How to include one template in another
+### How to include one template in another
 
 You can include one template in another using [{include}](https://github.com/umakantp/jsmart/wiki/include) and [{extends)](https://github.com/umakantp/jsmart/wiki/extends) tags. Although it may be useful if you want to port an existing set of Smarty templates in Javascript, you may be better off using [{function}](https://github.com/umakantp/jsmart/wiki/function) or [{capture}](https://github.com/umakantp/jsmart/wiki/capture). You may also consider creating [a custom plugin](https://github.com/umakantp/jsmart/wiki/Create-Plugin).
 
