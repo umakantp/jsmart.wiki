@@ -7,9 +7,9 @@ If your application is pure HTML and doesn't use any of the server side script l
 * Load a file from the server using Ajax 
 
 _my.tpl.html file_
-
-    {$greeting}, {$name}!
-
+```smarty
+{$greeting}, {$name}!
+```
 _main.html file_
 
     ...
