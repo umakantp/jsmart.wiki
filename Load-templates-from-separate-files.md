@@ -11,7 +11,7 @@ _my.tpl.html file_
 {$greeting}, {$name}!
 ```
 _main.html file_
-
+```html
     ...
     <script>
     //use jQuery .get() function
@@ -24,11 +24,12 @@ _main.html file_
     );
     </script>
     ...
+```
 
 * Load a file into IFRAME, then get template contents by ID 
 
 _my.tpl.html file_
-
+```html
     <html>
     <body>
 
@@ -38,9 +39,9 @@ _my.tpl.html file_
 
     </body>
     </html>
-
+```
 _main.html file_
-
+```html
     ...
     <iframe src='path/to/templates/my.tpl.html' style='display:none;' onload='onTplLoad(this)'></iframe>
     <script>
@@ -49,3 +50,4 @@ _main.html file_
         document.write( t.fetch({greeting:'Hello',name:'world'}) );
     }
     </script>
+```
