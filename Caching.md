@@ -16,5 +16,5 @@ if ('mytpl' in cache) {
     cache['mytpl'] = tpl.tree;    //store parse tree
 }
 
-    tpl.fetch(...);
+tpl.fetch(...);
 ```
