@@ -13,16 +13,16 @@ _my.tpl.html file_
 _main.html file_
 ```html
     ...
-    <script>
-    //use jQuery .get() function
+<script>
+    // Sse jQuery .get() function
     $.get(
         'path/to/templates/my.tpl.html',
         function(tplText) { 
             var t = new jSmart(tplText);
             document.write( t.fetch({greeting:'Hello',name:'world'}) ); 
-         }
+        }
     );
-    </script>
+</script>
     ...
 ```
 
@@ -30,24 +30,24 @@ _main.html file_
 
 _my.tpl.html file_
 ```html
-    <html>
-    <body>
+<html>
+<body>
 
-    <script id="myTpl" type="text/x-jsmart-tmpl"> 
-        {$greeting}, {$name}!
-    </script>
+<script id="myTpl" type="text/x-jsmart-tmpl"> 
+    {$greeting}, {$name}!
+</script>
 
-    </body>
-    </html>
+</body>
+</html>
 ```
 _main.html file_
 ```html
     ...
-    <iframe src='path/to/templates/my.tpl.html' style='display:none;' onload='onTplLoad(this)'></iframe>
-    <script>
-    function onTplLoad(iframe) {
-        var t = new jSmart( $(iframe).contents().find('#myTpl').html() );
-        document.write( t.fetch({greeting:'Hello',name:'world'}) );
-    }
-    </script>
+<iframe src='path/to/templates/my.tpl.html' style='display:none;' onload='onTplLoad(this)'></iframe>
+<script>
+function onTplLoad(iframe) {
+    var t = new jSmart( $(iframe).contents().find('#myTpl').html() );
+    document.write( t.fetch({greeting:'Hello',name:'world'}) );
+}
+</script>
 ```
