@@ -1,12 +1,12 @@
 {foreach} is used for looping over arrays of data. {foreach} has a simpler and cleaner syntax than the {section} loop, and can also loop over associative arrays. 
 ```smarty
-    {foreach $arrayvar as $itemvar}
+{foreach $arrayvar as $itemvar}
 
-    {foreach $arrayvar as $keyvar=>$itemvar} 
+{foreach $arrayvar as $keyvar=>$itemvar} 
 ```
 Smarty 2.x obsolete syntax is also supported.
 ```smarty
-    {foreach from=$myarray key="mykey" item="myitem"}
+{foreach from=$myarray key="mykey" item="myitem"}
 ```
 ### @key
 
@@ -31,7 +31,7 @@ This property can be used after the execution of a {foreach} loop to detect if d
 contains the number of iterations that this {foreach} will loop. This can be used inside or after the {foreach}. 
 
 ```smarty
-    {$colors = [black=>'#000', blue=>'#00F', green=>'#0F0', red=>'#F00', white=>'#FFF']}
+{$colors = [black=>'#000', blue=>'#00F', green=>'#0F0', red=>'#F00', white=>'#FFF']}
 
 {foreach $colors as $name=>$color}
     {if $color@first}
