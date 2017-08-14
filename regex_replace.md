@@ -11,8 +11,8 @@ Backslashes should be escaped e.g. \\s
 
 <table>
 <tr><th>Parameter Position </th><th> Type </th><th> Required </th><th> Default </th><th> Description </th></tr> 
-<tr><td>1</td><td>string</td><td>Yes</td><td>_n/a_</td><td>This is the regular expression to be replaced.</td></tr>
-<tr><td>2</td><td>string</td><td>Yes</td><td>_n/a_</td><td>This is the string of text to replace with.</td></tr>
+<tr><td>1</td><td>string</td><td>Yes</td><td>n/a</td><td>This is the regular expression to be replaced.</td></tr>
+<tr><td>2</td><td>string</td><td>Yes</td><td>n/a</td><td>This is the string of text to replace with.</td></tr>
 </table>
 
 Template:
