@@ -23,7 +23,7 @@ Template:
 ```
 
 output:
-
+```
 Blind woman gets new kidney from dad she hasn't seen in years.
 
 Blind woman gets new kidney
@@ -42,6 +42,6 @@ years.
 Blind woman gets new kidn
 ey from dad she hasn't se
 en in years.
-
+```
 
 see also [wordwrap in PHP Smarty documentation](http://www.smarty.net/docs/en/language.modifier.wordwrap.tpl)
