@@ -14,3 +14,5 @@ Template:
 
 Output:
     Psychics predict world didn't end yesterday.
+
+see also [cat](https://www.smarty.net/docs/en/language.modifier.cat.tpl) in PHP Smarty documentation
