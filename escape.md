@@ -33,7 +33,7 @@ Template:
 ```
 
 output:
-
+```
     'Stiff Opposition Expected to Casketless Funeral Plan'
     
     &#039;Stiff Opposition Expected to Casketless Funeral Plan&#039;
@@ -42,17 +42,17 @@ output:
     
     &#039;Stiff Opposition Expected to Casketless Funeral Plan&#039;
     
-    &lt;a
-href="?title=%27Stiff%20Opposition%20Expected%20to%20Casketless%20Funeral%20Plan%27"&gt;click here&lt;/a&gt;
+    <a
+href="?title=%27Stiff%20Opposition%20Expected%20to%20Casketless%20Funeral%20Plan%27">click here</a>
     
     \'Stiff Opposition Expected to Casketless Funeral Plan\'
     
-    &lt;a href="mailto:%62%6f%..snip..%65%74"&gt;&#x62;&#x6f;&#x62..snip..&#x65;&#x74;&lt;/a&gt;
+    <a href="mailto:%62%6f%..snip..%65%74"&gt;&#x62;&#x6f;&#x62..snip..&#x65;&#x74;</a>
     
     smarty [AT] example [DOT] com
     
     mail [AT] example [DOT] com
-    
+```
 
 see also [escape in PHP Smarty documentation](http://www.smarty.net/docs/en/language.modifier.escape.tpl)
 
