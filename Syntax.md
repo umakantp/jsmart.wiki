@@ -5,29 +5,31 @@
 ```
 
 ### Variables
-
+```smarty
     {$foo = 'bar'}                    {* create/assign variable *}
     {$foo}
     {$foo|upper|replace:'B':'G'}      {* variable with modifiers *}`
+```
 
 Output =>
 
     bar
     GAR
 
-see also [modifiers](https://github.com/umakantp/jsmart/wiki/syntax)
+see also [modifiers](https://github.com/umakantp/jsmart/wiki/Modifiers)
 
 ### Objects and arrays
-
-    {$person = [name=>[first=>'John'],age=>36]}  {* create object *}
+```smarty
+    {$person = [name=>[first=>'John'], age=>36]}  {* create object *}
     {$person.name.last = 'Doe'}                  {* add/set object property *}
     {$person['favorite gadget'] = 'iPad'}        {* object property name can have spaces *}
     I am {$person.name.first} {$person.name.last} and I like my {$person['favorite gadget']}
 
-    {$days = ['Sun','Mon','Tue']}               {* create array *}
+    {$days = ['Sun', 'Mon', 'Tue']}               {* create array *}
     {$days[] = 'Wed'}                           {* add to array *}
 
     Today is {$days[3]}
+```
 
 Output =>
 
@@ -39,55 +41,62 @@ Output =>
 
 Variable names will be expanded in double-quoted strings. 
 
+```smarty
     {$bar = "value of foo is '$foo'"}
     {$bar}
+```
 
 output =>
 
     value of foo is 'bar'
 
 If a variable contain any other character than _[0-9a-zA-Z_]_, it must be surrounded by _backticks_.
-
+```smarty
     {$foo = "`$person.name.first` has `$person['favorite gadget']`"} 
     {$foo}
+```
 
 output =>
 
     John has iPad
 
 Any Smarty tag will also be expanded in double quotes. 
-
+```smarty
     {$dayNames = "{foreach $days as $dayName} {$dayName@index+1}:'{$dayName|upper}'{if !$dayName@last},{/if} {/foreach}"} 
     Days of the week are: {$dayNames}
+```
 
 output =>
 
     Days of the week are:  1:'SUN',  2:'MON',  3:'TUE',  4:'WED'
 
 ### Functions
-
+```smarty
     {function 'sayHello' to=''}
        Hello {$to}!
     {/function}
 
     {sayHello to="whole `'world'|replace:w:W`"}
+```
 
 Output =>
 
     Hello whole World!
 
 Any Javascript function can be called
-
+```js
     function hello(to) { return 'Hello '+to; }
 
     (new jSmart(...)).fetch({ 
         helloAgain: function(to){ return hello(to) + ' again'; } 
      });
+```
 
 in template =>
-
+```smarty
      {hello('world')|replace:'world':'World'}
      {helloAgain('world')}
+```
 
 output =>
 
@@ -97,7 +106,7 @@ output =>
 see also [function](https://github.com/umakantp/jsmart/wiki/function)
 
 ### Javascript objects
-
+```js
     Person = function() {
         this.name = {
             first: 'John',
@@ -113,11 +122,11 @@ see also [function](https://github.com/umakantp/jsmart/wiki/function)
     (new jSmart(...)).fetch({ 
         human: new Person()
     });
-
+```
 in template =>
-
+```smarty
     {$human->getName('first')} {$human->getName('last')} of age {$human->age}
-
+```
 output =>
 
     John Doe of age 36
@@ -153,7 +162,7 @@ Operators in order of precedence, with the highest-precedence ones at the top.
 </table>
 
 ### Condition
-
+```smarty
     {if $foo == 'bar'}
         bar
     {elseif $foo eq 'buh'}
@@ -161,13 +170,13 @@ Operators in order of precedence, with the highest-precedence ones at the top.
     {else}
         smth else
     {/if}
-
+```
 see also [if](https://github.com/umakantp/jsmart/wiki/if)
 
 ### Iterate over arrays and objects
 
 ### [{foreach}](https://github.com/umakantp/jsmart/wiki/foreach)
-
+```smarty
     {$colors = [red=>'#f00', green=>'#0f0', blue=>'#00f']}
 
     {foreach $colors as $name => $code}
@@ -175,15 +184,16 @@ see also [if](https://github.com/umakantp/jsmart/wiki/if)
     {foreachelse}
         no colors
     {/foreach}
-
+```
 output =>
-
+```html
     <p style='color:#f00'>0: red</p>
     <p style='color:#0f0'>1: green</p>
     <p style='color:#00f'>2: blue</p>
+```
 
 ### [{section}](https://github.com/umakantp/jsmart/wiki/section)
-
+```smarty
     {$colorNames = [red,green,blue]}
     {$colorCodes = ['#f00','#0f0','#00f']}
 
@@ -192,55 +202,56 @@ output =>
     {sectionelse}
        no colors
     {/section}
-
+```
 output =>
-
+```html
     <p style='color:#f00'>0: red</p>
     <p style='color:#0f0'>1: green</p>
     <p style='color:#00f'>2: blue</p>
+```
 
 ### [{for}](https://github.com/umakantp/jsmart/wiki/for)
-
+```smarty
     {for $i=0 to $colorNames|count-1}
         <p style='color:{$colorCodes[$i]}'>{$i}: {$colorNames[$i]}</p>
     {/for}
-
+```
 output=>
-
+```html
     <p style='color:#f00'>0: red</p>
     <p style='color:#0f0'>1: green</p>
     <p style='color:#00f'>2: blue</p>
-
+```
 ### while
-
+```smarty
     {$j = $colorNames|count}
     {while --$j>=0}
         <p style='color:{$colorCodes[$j]}'>{$j}: {$colorNames[$j]}</p>
     {/while}
-
+```
 output =>
-
+```html
     <p style='color:#00f'>2: blue</p>
     <p style='color:#0f0'>1: green</p>
     <p style='color:#f00'>0: red</p>
-
+```
 see also break, [continue](https://github.com/umakantp/jsmart/wiki/continue)
 
 ### Escape HTML
-
+```smarty
     {$foo = '<b>bar</b>'}
     {setfilter escape}
         {$foo}
     {/setfilter}
-
+```
 output =>
-
+```html
     &lt;b&gt;bar&lt;/b&gt;
-
+```
 see also [escape_html](https://github.com/umakantp/jsmart/wiki/escape_html)
 
 ### Filters
-
+```smarty
     {$foo = 'b a r'}
     1: {$foo}
 
@@ -248,7 +259,7 @@ see also [escape_html](https://github.com/umakantp/jsmart/wiki/escape_html)
         2: {$foo}
         3: {$foo nofilter}
     {/setfilter}
-
+```
 output =>
 
     1: b a r
@@ -260,32 +271,32 @@ see also [addDefaultModifier](https://github.com/umakantp/jsmart/wiki/addDefault
 ### Template inclusion
 
 main:
-
+```smarty
     this is main,
     {include incl}
-
+```
 incl:
-
+```smarty
     this is included
     this is main,
-
+```
 output =>
-
+```smarty
     this is included
-
+```
 see also [Include Templates](https://github.com/umakantp/jsmart/wiki/Include Templates), [include](https://github.com/umakantp/jsmart/wiki/include), [getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate)
 
 ### Template inheritance and overriding
 
 parent:
-
+```smarty
     Hello from {block hello}parent{/block}!
-
+```
 child:
-
+```smarty
     {extends parent}
     {block hello}child{/block}
-
+```
 output =>
 
     Hello from child!
@@ -293,11 +304,11 @@ output =>
 see also [Template inheritance](https://github.com/umakantp/jsmart/wiki/Template inheritance), [extends](https://github.com/umakantp/jsmart/wiki/extends), [block](https://github.com/umakantp/jsmart/wiki/block), [getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate)
 
 ### Default delimiters
-
+```js
     jSmart.prototype.auto_literal = false;
     jSmart.prototype.left_delimiter = '<%=';
     jSmart.prototype.right_delimiter = '%>';
-
+```
 in template =>
 
     <%= $foo='bar' %>
