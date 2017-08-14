@@ -7,7 +7,7 @@ This value is concatenated to the given variable.
 
 Template:
 ```smarty
-{$articleTitle = 'Psychics predict world didn't end'}
+{$articleTitle = 'Psychics predict world didn\'t end'}
 
 {$articleTitle|cat:' yesterday.'}
 ```
