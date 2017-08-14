@@ -11,11 +11,11 @@
 * [count_sentences](https://github.com/umakantp/jsmart/wiki/count_sentences)
 * [count_words](https://github.com/umakantp/jsmart/wiki/count_words)
 * [date_format](https://github.com/umakantp/jsmart/wiki/date_format)
-* default
+* [default](https://github.com/umakantp/jsmart/wiki/default)
 * [escape](https://github.com/umakantp/jsmart/wiki/escape)
-* indent
-* lower
-* nl2br
+* [indent](https://github.com/umakantp/jsmart/wiki/indent)
+* [lower](https://github.com/umakantp/jsmart/wiki/lower)
+* [nl2br](https://github.com/umakantp/jsmart/wiki/nl2br)
 * [regex_replace](https://github.com/umakantp/jsmart/wiki/regex_replace)
 * replace
 * spacify
