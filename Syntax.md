@@ -1,7 +1,8 @@
 
 ### Comments
-
+```smarty
     {* this is comment *}
+```
 
 ### Variables
 
