@@ -9,8 +9,7 @@ Smarty 2.x obsolete syntax is also supported.
 {foreach from=$myarray key="mykey" item="myitem"}
 ```
 ### @key
-
-    Although you can retrieve the array key with the syntax {foreach $myArray as $myKey => $myValue}, the key is always available as $myValue@key within the {foreach} loop. 
+Although you can retrieve the array key with the syntax {foreach $myArray as $myKey => $myValue}, the key is always available as $myValue@key within the {foreach} loop. 
 
 ### @index
 contains the current array index, starting with zero
