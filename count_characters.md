@@ -20,4 +20,4 @@ output:
     29
     33
 
-see also [cat in PHP Smarty](https://www.smarty.net/docs/en/language.modifier.count.characters.tpl) documentation.
+see also [count characters in PHP Smarty](https://www.smarty.net/docs/en/language.modifier.count.characters.tpl) documentation.
