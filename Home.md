@@ -23,6 +23,7 @@
 * [strip](https://github.com/umakantp/jsmart/wiki/strip)
 * [string_tags](https://github.com/umakantp/jsmart/wiki/strip_tags)
 * [truncate](https://github.com/umakantp/jsmart/wiki/truncate)
+* [unescape](https://github.com/umakantp/jsmart/wiki/unescape)
 * [upper](https://github.com/umakantp/jsmart/wiki/upper)
 * [wordwrap](https://github.com/umakantp/jsmart/wiki/wordwrap)
 
