@@ -3,7 +3,7 @@
 ### [Syntax](https://github.com/umakantp/jsmart/wiki/Syntax)
 
 ### [Variable modifiers](https://github.com/umakantp/jsmart/wiki/Modifiers)
-* capitalize 
+* [capitalize](https://github.com/umakantp/jsmart/wiki/capitalize)
 * cat
 * [count](https://github.com/umakantp/jsmart/wiki/count)
 * count_characters
