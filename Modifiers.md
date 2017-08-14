@@ -21,4 +21,4 @@ output =>
     FOOBAR 
     HELLO WORLD!
 
-jSmart has some modifiers built in. Main documentation has [list of modifiers](https://github.com/umakantp/jsmart/wiki#variable-modifiers) available. [Building custom modifiers](https://github.com/umakantp/jsmart/wiki/Create-Plugin#variable-modifier-plugin) plugin can be done easily in the jSmart.
+jSmart has some modifiers built in. Main documentation has [list of modifiers](https://github.com/umakantp/jsmart/wiki#variable-modifiers) available. [Building custom modifiers](https://github.com/umakantp/jsmart/wiki/Create-Plugin#variable-modifier-plugin) using plugin is easy using jSmart.
