@@ -1,4 +1,4 @@
-Capitalizes the first letter of all words in a variable. This is similar to the PHP [ucwords()] (http://php.net/ucwords) function.
+Capitalizes the first letter of all words in a variable. This is similar to the PHP [ucwords()](http://php.net/ucwords) function.
 
 <table>
 <tr><th>Parameter Position </th><th> Type </th><th> Required </th><th> Default </th><th> Description </th></tr> 
