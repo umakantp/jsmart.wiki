@@ -6,10 +6,10 @@
 * [capitalize](https://github.com/umakantp/jsmart/wiki/capitalize)
 * [cat](https://github.com/umakantp/jsmart/wiki/cat)
 * [count](https://github.com/umakantp/jsmart/wiki/count)
-* count_characters
-* count_paragraphs
-* count_sentences
-* count_words
+* [count_characters](https://github.com/umakantp/jsmart/wiki/count_characters)
+* [count_paragraphs](https://github.com/umakantp/jsmart/wiki/count_paragraphs)
+* [count_sentences](https://github.com/umakantp/jsmart/wiki/count_sentences)
+* [count_words](https://github.com/umakantp/jsmart/wiki/count_words)
 * [date_format](https://github.com/umakantp/jsmart/wiki/date_format)
 * default
 * [escape](https://github.com/umakantp/jsmart/wiki/escape)
