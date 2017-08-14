@@ -17,13 +17,13 @@
 * [lower](https://github.com/umakantp/jsmart/wiki/lower)
 * [nl2br](https://github.com/umakantp/jsmart/wiki/nl2br)
 * [regex_replace](https://github.com/umakantp/jsmart/wiki/regex_replace)
-* replace
-* spacify
+* [replace](https://github.com/umakantp/jsmart/wiki/replace)
+* [spacify](https://github.com/umakantp/jsmart/wiki/spacify)
 * [string_format](https://github.com/umakantp/jsmart/wiki/string_format)
-* strip
-* string_tags
-* truncate
-* upper
+* [strip](https://github.com/umakantp/jsmart/wiki/strip)
+* [string_tags](https://github.com/umakantp/jsmart/wiki/strip_tags)
+* [truncate](https://github.com/umakantp/jsmart/wiki/truncate)
+* [upper](https://github.com/umakantp/jsmart/wiki/upper)
 * [wordwrap](https://github.com/umakantp/jsmart/wiki/wordwrap)
 
 ### [Built-in Statements and Functions](https://github.com/umakantp/jsmart/wiki/Statements-and-functions)
