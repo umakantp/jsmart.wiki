@@ -6,6 +6,10 @@ Replaces all spaces, newlines and tabs with a single space, or with the supplied
 
 ***
 
+<table>
+<tr><th>Parameter Position </th><th> Type </th><th> Required </th><th> Default </th><th> Description </th></tr> 
+<tr><td>1</td><td>string</td><td>No</td><td>one space</td><td>This value is replace when srtiping space, new line and tabs.</td></tr>
+</table>
 
 Template:
 ```smarty
