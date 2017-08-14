@@ -22,11 +22,11 @@ Template:
 
 {$articleTitle|escape:'htmlall'} {* escapes ALL html entities *}
 
-<a href="?title={$articleTitle|escape:'url'}">click here</a>
+&lt;a href="?title={$articleTitle|escape:'url'}"&gt;click here&lt;/a&gt;
 
 {$articleTitle|escape:'quotes'}
 
-<a href="mailto:{$EmailAddress|escape:"hex"}">{$EmailAddress|escape:"hexentity"}</a>
+&lt;a href="mailto:{$EmailAddress|escape:"hex"}"&gt;{$EmailAddress|escape:"hexentity"}&lt;/a&gt;
 {$EmailAddress|escape:'mail'}    {* this converts to email to text *}
 
 {'mail@example.com'|escape:'mail'}
