@@ -6,10 +6,10 @@ Count all elements in an array or own properties in an object.
 </table>
 
 ```smarty
-    {$a = ['a','b','c','d']}
-    {$a|count}               //== 4
+{$a = ['a','b','c','d']}
+{$a|count}               //== 4
 
-    {$person = [name=>[first=>'John',last=>'Doe'], age=>36]}
-    {$person|count}          //== 2
-    {$person|count:1}        //== 4
+{$person = [name=>[first=>'John',last=>'Doe'], age=>36]}
+{$person|count}          //== 2
+{$person|count:1}        //== 4
 ```
