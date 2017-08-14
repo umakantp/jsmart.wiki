@@ -4,7 +4,7 @@
 
 ### [Variable modifiers](https://github.com/umakantp/jsmart/wiki/Modifiers)
 * [capitalize](https://github.com/umakantp/jsmart/wiki/capitalize)
-* cat
+* [cat](https://github.com/umakantp/jsmart/wiki/cat)
 * [count](https://github.com/umakantp/jsmart/wiki/count)
 * count_characters
 * count_paragraphs
