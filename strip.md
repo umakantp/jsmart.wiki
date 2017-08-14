@@ -2,7 +2,7 @@ Replaces all spaces, newlines and tabs with a single space, or with the supplied
 
 ***
 
-**Note:-** If you want to strip blocks of template text, use the built-in ({strip})[https://github.com/umakantp/jsmart/wiki/strip_func] function.
+**Note:-** If you want to strip blocks of template text, use the built-in [{strip}](https://github.com/umakantp/jsmart/wiki/strip_func) function.
 
 ***
 
