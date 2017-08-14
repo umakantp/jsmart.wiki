@@ -5,7 +5,7 @@ This modifier for some formats may use JavaScript ports of PHP functions [htmlsp
 <table>
 <tr><th>Parameter Position </th><th> Type </th><th> Required </th><th> Default </th><th> Description </th></tr> 
 <tr><td>1</td><td>string</td><td>No</td><td>html</td><td>This is the escape format to use. Possible values are: html, htmlall, url, urlpathinfo, quotes, hex, hexentity, decentity, mail, nonstd, javascript</td></tr>
-<tr><td>2</td><td>string</td><td>No</td><td>UTF-8</td><td>The character set encoding passed to htmlentities() et. al. ISO-8859-1, UTF-8, and any character set supported by [htmlentities()](http://php.net/htmlentities)</td></tr>
+<tr><td>2</td><td>string</td><td>No</td><td>UTF-8</td><td>The character set encoding passed to htmlentities() et. al. ISO-8859-1, UTF-8, and any character set supported by <a href="http://php.net/htmlentities">htmlentities()</a></td></tr>
 <tr><td>3</td><td>boolean</td><td>No</td><td>true</td><td>Double encode entites from &amp; to &amp;amp; (applys to html and htmlall only)</td></tr>
 </table>
 
