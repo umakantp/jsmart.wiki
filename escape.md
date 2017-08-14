@@ -42,12 +42,12 @@ output:
     
     &#039;Stiff Opposition Expected to Casketless Funeral Plan&#039;
     
-    <a
-href="?title=%27Stiff%20Opposition%20Expected%20to%20Casketless%20Funeral%20Plan%27">click here</a>
+    &lt;a
+href="?title=%27Stiff%20Opposition%20Expected%20to%20Casketless%20Funeral%20Plan%27"&gt;click here&lt;/a&gt;
     
     \'Stiff Opposition Expected to Casketless Funeral Plan\'
     
-    <a href="mailto:%62%6f%..snip..%65%74">&#x62;&#x6f;&#x62..snip..&#x65;&#x74;</a>
+    &lt;a href="mailto:%62%6f%..snip..%65%74"&gt;&#x62;&#x6f;&#x62..snip..&#x65;&#x74;&lt;/a&gt;
     
     smarty [AT] example [DOT] com
     
