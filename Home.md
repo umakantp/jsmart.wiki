@@ -37,7 +37,6 @@
 * [{config_load}](https://github.com/umakantp/jsmart/wiki/config_load)
 * [{continue}](https://github.com/umakantp/jsmart/wiki/continue)
 * [{debug}](https://github.com/umakantp/jsmart/wiki/debug)
-* {eval}
 * [{extends}](https://github.com/umakantp/jsmart/wiki/extends)
 * [{for} {forelse}](https://github.com/umakantp/jsmart/wiki/for)
 * [{foreach} {foreachelse}](https://github.com/umakantp/jsmart/wiki/foreach)
