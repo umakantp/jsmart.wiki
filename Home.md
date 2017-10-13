@@ -73,7 +73,7 @@
 * [jSmart constructor](https://github.com/umakantp/jsmart/wiki/constructor)
 * [fetch](https://github.com/umakantp/jsmart/wiki/fetch-API) - returns the template output
 * [prototype.registerPlugin](https://github.com/umakantp/jsmart/wiki/registerPlugin) - dynamically register plugins
-* [prototype.escape_html](https://github.com/umakantp/jsmart/wiki/escape_html)
+* [escapeHtml](https://github.com/umakantp/jsmart/wiki/escapeHtml)
 * [addDefaultModifier](https://github.com/umakantp/jsmart/wiki/addDefaultModifier)
 * [prototype.registerFilter](https://github.com/umakantp/jsmart/wiki/registerFilter)
 * configLoad
