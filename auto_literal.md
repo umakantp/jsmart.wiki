@@ -6,7 +6,7 @@ The Smarty delimiters (default _{_ and _}_ ) will be ignored so long as there ar
 
         jSmart.prototype.auto_literal = false;
 
-        var tpl = new jSmart(' { $foo } ');
+        var tpl = new jSmart(' { $foo } ', { autoLiteral: false }); // Or pass locally which overrides jSmart.prototype.auto_literal
 
         tpl.fetch({foo:'bar'});  //will return ' bar '
 
