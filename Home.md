@@ -47,7 +47,7 @@
 * [{include}](https://github.com/umakantp/jsmart/wiki/include)
 * [{include_javascript}](https://github.com/umakantp/jsmart/wiki/include_javascript)
 * [{include_php}](https://github.com/umakantp/jsmart/wiki/include_php)
-* {insert}
+* [{insert}](https://github.com/umakantp/jsmart/wiki/insert)
 * {ldelim},{rdelim}
 * {literal}
 * [{nocache}](https://github.com/umakantp/jsmart/wiki/nocache)
@@ -56,7 +56,7 @@
 ### Plugins
 * {counter}
 * {cycle}
-* {eval}
+* [{eval}](https://github.com/umakantp/jsmart/wiki/eval)
 * [{fetch}](https://github.com/umakantp/jsmart/wiki/fetch)
 * {html_checkboxes}
 * [{html_image}](https://github.com/umakantp/jsmart/wiki/html_image)
