@@ -1,3 +1,4 @@
+### **Tag is not supported anymore**
 Loads and executes javascript code at run-time. 
 
 <table>
