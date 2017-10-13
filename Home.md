@@ -72,17 +72,17 @@
 ### API
 * [jSmart constructor](https://github.com/umakantp/jsmart/wiki/constructor)
 * [fetch](https://github.com/umakantp/jsmart/wiki/fetch-API) - returns the template output
-* [prototype.registerPlugin](https://github.com/umakantp/jsmart/wiki/registerPlugin) - dynamically register plugins
-* [escapeHtml](https://github.com/umakantp/jsmart/wiki/escapeHtml)
+* [jSmart.prototype.registerPlugin](https://github.com/umakantp/jsmart/wiki/registerPlugin) - dynamically register plugins
+* [jSmart.prototype.escapeHtml](https://github.com/umakantp/jsmart/wiki/escapeHtml)
 * [addDefaultModifier](https://github.com/umakantp/jsmart/wiki/addDefaultModifier)
-* [prototype.registerFilter](https://github.com/umakantp/jsmart/wiki/registerFilter)
+* [jSmart.prototype.registerFilter](https://github.com/umakantp/jsmart/wiki/registerFilter)
 * configLoad
 * clearConfig
-* [prototype.getConfig](https://github.com/umakantp/jsmart/wiki/getConfig) - returns config text
-* [prototype.getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate) - returns template text
-* [prototype.getFile](https://github.com/umakantp/jsmart/wiki/getFile) - return file's text
-* [prototype.getJavascript](https://github.com/umakantp/jsmart/wiki/getJavascript) - return JavaScript code
-* [prototype.auto_literal](https://github.com/umakantp/jsmart/wiki/auto_literal)
+* [jSmart.prototype.getConfig](https://github.com/umakantp/jsmart/wiki/getConfig) - returns config text
+* [jSmart.prototype.getTemplate](https://github.com/umakantp/jsmart/wiki/getTemplate) - returns template text
+* [jSmart.prototype.getFile](https://github.com/umakantp/jsmart/wiki/getFile) - return file's text
+* [jSmart.prototype.getJavascript](https://github.com/umakantp/jsmart/wiki/getJavascript) - return JavaScript code
+* [jSmart.prototype.auto_literal](https://github.com/umakantp/jsmart/wiki/auto_literal)
 * jSmart.prototype.debugging
 * [prototype.left_delimiter, prototype.right_delimiter](https://github.com/umakantp/jsmart/wiki/left_right_delimiter)
 
