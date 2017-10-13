@@ -21,7 +21,7 @@
 * [spacify](https://github.com/umakantp/jsmart/wiki/spacify)
 * [string_format](https://github.com/umakantp/jsmart/wiki/string_format)
 * [strip](https://github.com/umakantp/jsmart/wiki/strip)
-* [string_tags](https://github.com/umakantp/jsmart/wiki/strip_tags)
+* [strip_tags](https://github.com/umakantp/jsmart/wiki/strip_tags)
 * [truncate](https://github.com/umakantp/jsmart/wiki/truncate)
 * [unescape](https://github.com/umakantp/jsmart/wiki/unescape)
 * [upper](https://github.com/umakantp/jsmart/wiki/upper)
