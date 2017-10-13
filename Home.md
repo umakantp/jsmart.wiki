@@ -84,7 +84,7 @@
 * [jSmart.prototype.getJavascript](https://github.com/umakantp/jsmart/wiki/getJavascript) - return JavaScript code
 * [jSmart.prototype.auto_literal](https://github.com/umakantp/jsmart/wiki/auto_literal)
 * jSmart.prototype.debugging
-* [prototype.left_delimiter, prototype.right_delimiter](https://github.com/umakantp/jsmart/wiki/left_right_delimiter)
+* [prototype.left_delimiter, prototype.right_delimiter](https://github.com/umakantp/jsmart/wiki/Left-and-right-delimiter)
 
 ### [Extending jSmart With Plugins](https://github.com/umakantp/jsmart/wiki/Create-Plugin)
 * [How to include one template in another](https://github.com/umakantp/jsmart/wiki/Include-Templates)
