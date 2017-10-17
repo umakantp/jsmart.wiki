@@ -9,7 +9,7 @@ The default implementation of getTemplate() throws an exception. So, it is up to
         return document.getElementById(id).innerHTML;
     }
 
-    /* CommonJS example: */
+    /* Nodejs example: */
     var fs = require('fs');
 
     jSmart.prototype.getTemplate = function(name) {
